@@ -1,1 +1,3 @@
 Welcome to the wcag21 wiki!
+
+We may not do much with this wiki, but the main item here is the [Instructions on submitting WCAG 2.1 SC Proposals](https://github.com/w3c/wcag21/wiki/Proposals-for-new-Success-Criteria).
