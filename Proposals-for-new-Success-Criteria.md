@@ -1,3 +1,5 @@
+Proposals for new Success Criteria need to be entered as GitHub Issues in this repository, and the following information and structure is needed before the Working Group will review the proposal (please use the heading structure as shown in this wiki, and in [Issue 1](https://github.com/w3c/wcag21/issues/1).  In addition, please mark the issue as with the "SC Proposal" label and send an email to the WCAG list indicating that the proposal is ready for review.
+
 ## SC Shortname
 This is the short name for the SC (e.g. "Non-text Content" is the short name for SC 1.1.1 in WCAG 2.0)
 
