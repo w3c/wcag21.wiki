@@ -50,15 +50,16 @@ And if you view the rawgit.com version you see a blank page (because the code is
 https://rawgit.com/w3c/wcag21/extra-help_ISSUE-45/guidelines/sc/21/extra-help.html
 
 For the SC itself, the commented code will look like this:
-'''<!--
-<section class="sc proposed">
-   <h4>{handle}</h4>
-   <p class="conformance-level"></p>
-   <p class="change">Proposed</p>
-   <p>{SC text}</p>
-</section>
--->
-'''
+
+    <!--
+    <section class="sc proposed">
+       <h4>{handle}</h4>
+       <p class="conformance-level"></p>
+       <p class="change">Proposed</p>
+       <p>{SC text}</p>
+    </section>
+    -->
+
 
 ### Steps to Update the SC text with the current draft text:
 
@@ -75,14 +76,14 @@ For the SC itself, the commented code will look like this:
 [cid:8C937BEE-28BC-4704-91EF-811A1781589C]
 
 For a missing definition, the commented code will look like this:
-'''<!--
-<dt class="proposed"><dfn>{term}</dfn></dt>
-<dd class="proposed">
-   <p class="change">Proposed</p>
-   <p>{term}</p>
-</dd>
--->
-'''
+
+    <!--
+    <dt class="proposed"><dfn>{term}</dfn></dt>
+    <dd class="proposed">
+       <p class="change">Proposed</p>
+       <p>{term}</p>
+    </dd>
+    -->
 
 ### Steps to update definitions:
 
@@ -94,4 +95,3 @@ For a missing definition, the commented code will look like this:
 6.  Replace the “{term}” in line 5 with the text of the definition. For definitions that have more than one paragraph, add paragraphs as needed (same for any needed list markup).
 7.  To save the changes, find the “commit changes” section at the bottom of the page, add a commit message (e.g. "Initial addition of definition text" , make sure the “commit directly to the [whatever] branch” radio button is selected, and click the “commit changes” button.
 8.  Repeat for additional definitions associated with this proposed SC.
-
