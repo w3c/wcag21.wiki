@@ -76,7 +76,7 @@ For the SC itself, the commented code will look like this:
 9. Click on the pencil icon to edit the file.
 10. Locate the reference to the SC's HTML file. The easiest way is likely with the browser's find command. Once located, it may show commented code:
 
-    <!-- <section data-include="sc/21/minimize-user-errors.html" data-include-replace="true"></section> -->
+     `<!-- <section data-include="sc/21/minimize-user-errors.html" data-include-replace="true"></section> -->`
 
 11. Remove the comments, add a commit message at the bottom of the page and commit the changes to the current branch by clicking the "commit changes" button.
 
@@ -105,6 +105,6 @@ For a missing definition, the commented code will look like this:
 10. Click on the pencil icon to edit the file.
 11. Locate the reference to the SC's glossary file (or files if more than one definition is used). The easiest way is likely with the browser's find command. Once located, it may show commented code:
 
-      <!-- <dt data-include="terms/21/important-information.html" data-include-replace="true"></dt> -->
+      ` <!-- <dt data-include="terms/21/important-information.html" data-include-replace="true"></dt> -->`
 
 12. Remove the comments, add a commit message at the bottom of the page and commit the changes to the current branch by clicking the "commit changes" button.
