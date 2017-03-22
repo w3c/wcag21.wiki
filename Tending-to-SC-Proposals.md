@@ -19,7 +19,6 @@ Issue 2 for “Change of Content” is used as an example throughout the steps.
 8.  Find the HTML file (or files if the proposed SC has multiple definitions) and copy the URI for each term into a separate document.
 9.  Once you have the URIs for the SC and each definition, you can close the browser window for the branch but keep the issue window open. We are ready for the changes to the issue.
 10. You should have permissions to edit the original issue description. We hope that this will be the last time we do this. Click on the pencil icon at the top and right side of the issue
-[cid:EC1921EA-7ACD-49D6-B751-E2397387FB4E]
 11. On the first line of the issue description put:
 
 \# Current versions of SC and Definitions
@@ -29,15 +28,15 @@ Issue 2 for “Change of Content” is used as an example throughout the steps.
 \- \[SC for viewing\](https://rawgit.com/w3c/wcag21/change-of-content_ISSUE-2/guidelines/sc/21/change-of-content.html) | \[SC for editing\](https://github.com/w3c/wcag21/blob/change-of-content_ISSUE-2/guidelines/sc/21/change-of-content.html)
 
 13. Now edit the two URI – the second one is for the link to the editing version of the SC and this is the first link you copied in step #4 above. The URI for the “SC for viewing” is the same URI except that “github.com” is replaced with “rawgit.com” and the “blob/“ is removed from the URI.
-14. On the third line (and possibly on additional lines if there is more than one definition) we will provide the definition links. Again, copy and paste the following and then edit the URI as in step #13, except that you will use the link or links to the definitions that you copied in step #8.
+14. On the third line (and possibly on additional lines if there is more than one definition) we will provide the definition links. Again, copy and paste the following and then edit the URI as in step #13, except that you will use the link or links to the definitions that you copied in step #8. You will also need to update the link text from "Change of Content" to your glossary term, two times.
 
 \- \[Change of Content definition for viewing\](https://rawgit.com/w3c/wcag21/change-of-content_ISSUE-2/guidelines/terms/21/change-of-content.html) | \[Change of Content definition for editing\](https://github.com/w3c/wcag21/blob/change-of-content_ISSUE-2/guidelines/terms/21/change-of-content.html)
 
-15. Finally, on the next line paste the following and replace the “#change-of-content” with the file name from the URL copied in step #4 (for issue 2 it would be "change-of-content.html” but strip off the “.html”. This will provide a link to the proposed SC in the document in context.
+15. Finally, on the next line paste the following and replace the “#change-of-content” with the file name from the URL copied in step #4 (for issue 2 it would be "change-of-content.html” but strip off the “.html”. You will also need to adjust the branch from "change-of-content_ISSUE-2" to the correct branch name. This will provide a link to the proposed SC in the document in context.
 \- \[SC in full draft guideline\](https://rawgit.com/w3c/wcag21/change-of-content_ISSUE-2/guidelines/#change-of-content)
 
 16. Click “update comment”.
-17. Test your links to make sure they work - if blank pages or commented out code appear, see the next section.
+17. Test your links to make sure they work - if blank pages or commented out code appears, see the next section.
 
 ### Help!
 If this is too confusing or you are otherwise having trouble, please try at least to email the links copied in steps 4 and 8 to Andrew, Josh, and Michael.
@@ -63,7 +62,7 @@ For the SC itself, the commented code will look like this:
 
 ### Steps to Update the SC text with the current draft text:
 
-1.  Go to the page with the commented code.
+1.  Go to the page with the commented code by following the link from the issue. (e.g. https://github.com/w3c/wcag21/blob/extra-help_ISSUE-45/guidelines/sc/21/extra-help.html) 
 2.  Click on the pencil on the right side of the page to edit the code.
 3.  Remove the HTML comment indicators (on line 1 and line 8)
 4.  Replace “{handle}” with the SC title. All Words Get Capitalized (Even In Parentheses).
@@ -73,8 +72,15 @@ For the SC itself, the commented code will look like this:
   - To refer to a linked definition, just put wrap the term in an anchor element, like <a>this</a>. It seems wrong, but it is all we need to generate the link properly.
   - Use the FPWD as a reference if you have specific coding questions, or ask AWK or Michael.
 7.  To save the changes, find the “commit changes” section at the bottom of the page, add a commit message (e.g. Initial addition of proposed SC text”), make sure the “commit directly to the [whatever] branch” radio button is selected, and click the “commit changes” button.
-[cid:8C937BEE-28BC-4704-91EF-811A1781589C]
+8. In the same branch as the SC (in this case it would be the "extra-help_ISSUE-45" branch), locate the guidelines directory and open the index.html file.
+9. Click on the pencil icon to edit the file.
+10. Locate the reference to the SC's HTML file. The easiest way is likely with the browser's find command. Once located, it may show commented code:
 
+    <!-- <section data-include="sc/21/minimize-user-errors.html" data-include-replace="true"></section> -->
+
+11. Remove the comments, add a commit message at the bottom of the page and commit the changes to the current branch by clicking the "commit changes" button.
+
+### Steps to update the definition text
 For a missing definition, the commented code will look like this:
 
     <!--
@@ -94,4 +100,11 @@ For a missing definition, the commented code will look like this:
 5.  Add “A”, “AA”, or “AAA” to the paragraph with the “conformance-level” class.
 6.  Replace the “{term}” in line 5 with the text of the definition. For definitions that have more than one paragraph, add paragraphs as needed (same for any needed list markup).
 7.  To save the changes, find the “commit changes” section at the bottom of the page, add a commit message (e.g. "Initial addition of definition text" , make sure the “commit directly to the [whatever] branch” radio button is selected, and click the “commit changes” button.
-8.  Repeat for additional definitions associated with this proposed SC.
+8. Repeat for additional definitions associated with this proposed SC.
+9. In the same branch as the SC (in this case it would be the "extra-help_ISSUE-45" branch), locate the guidelines directory and open the index.html file.
+10. Click on the pencil icon to edit the file.
+11. Locate the reference to the SC's glossary file (or files if more than one definition is used). The easiest way is likely with the browser's find command. Once located, it may show commented code:
+
+      <!-- <dt data-include="terms/21/important-information.html" data-include-replace="true"></dt> -->
+
+12. Remove the comments, add a commit message at the bottom of the page and commit the changes to the current branch by clicking the "commit changes" button.
