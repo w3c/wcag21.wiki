@@ -6,6 +6,12 @@ I expect that this will take you 3-5 minutes per issue. If you run into difficul
 ### The “figure it out yourself” version of the instructions
 Look at  the top of the initial comment for Issue 2 (https://github.com/w3c/wcag21/issues/2) and do the same for your issue, being careful to select the right branch for the URI’s you use (see step 2 in the longer instructions).
 
+What is needed is a section titled "Current versions of SC and Definitions" at the top of the first comment in the issue, followed by these links (all of the links point to locations in the branch dedicated to the issue):
+* Link to SC for viewing | link to SC for editing
+* Link to definition1 for viewing | link to definition1 for editing
+* Link to definition2 for viewing | link to definition2 for editing
+* Link to full guideline in the draft guideline
+
 ### The “step-by-step” version 
 Issue 2 for “Change of Content” is used as an example throughout the steps.
 
