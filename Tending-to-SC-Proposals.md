@@ -75,7 +75,7 @@ For the SC itself, the commented code will look like this:
 5.  Add “A”, “AA”, or “AAA” to the paragraph with the “conformance-level” class.
 6.  Replace “{SC text}” with the text of the SC.
   - If the SC is longer than a single paragraph you will need to add paragraphs or lists or whatever is needed to represent the SC.
-  - To refer to a linked definition, just put wrap the term in an anchor element, like <a>this</a>. It seems wrong, but it is all we need to generate the link properly.
+  - To refer to a linked definition, just put wrap the term in an anchor element, like `<a>this</a>`. It seems wrong, but it is all we need to generate the link properly.
   - Use the FPWD as a reference if you have specific coding questions, or ask AWK or Michael.
 7.  To save the changes, find the “commit changes” section at the bottom of the page, add a commit message (e.g. Initial addition of proposed SC text”), make sure the “commit directly to the [whatever] branch” radio button is selected, and click the “commit changes” button.
 8. In the same branch as the SC (in this case it would be the "extra-help_ISSUE-45" branch), locate the guidelines directory and open the index.html file.
