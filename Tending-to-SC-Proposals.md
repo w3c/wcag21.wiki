@@ -27,7 +27,7 @@ Issue 2 for “Change of Content” is used as an example throughout the steps.
 10. You should have permissions to edit the original issue description. We hope that this will be the last time we do this. Click on the pencil icon at the top and right side of the issue
 11. On the first line of the issue description put:
 
-\# Current versions of SC and Definitions
+\#\# Current versions of SC and Definitions
 
 12. On the second line you are going to use the Github syntax for links to provide links to the SC -  the best thing to do is copy and paste this example and then modify it. Paste the following:
 
