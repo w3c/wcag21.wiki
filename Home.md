@@ -4,4 +4,4 @@ We may not do much with this wiki, but the main item here is the [Instructions o
 
 Instructions to [edit / tend to an SC](https://github.com/w3c/wcag21/wiki/Tending-to-SC-Proposals).
 
-Details on [responding to comments for SC managers] (https://github.com/w3c/wcag21/wiki/WCAG-2.1-Comments-response-process-for-SC-Managers).
+Details on [responding to comments for SC managers](https://github.com/w3c/wcag21/wiki/WCAG-2.1-Comments-response-process-for-SC-Managers).
