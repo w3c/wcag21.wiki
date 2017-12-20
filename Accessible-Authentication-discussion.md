@@ -30,6 +30,6 @@ Re-authentication processes do not rely upon the user to do any of the following
 
 Exceptions: 
 
-- Re-authentication process can rely on the user or user-agent entering personal identification information such as name, username, address, email address or national identification number if the web content does not block automatic entry.
+- Re-authentication process can rely on the user or user-agent entering personal identification information such as name, username, password, address, email address or national identification number if the web content does not block automatic entry.
 
 - There are governing statutory requirements that require the use of memorisation, calculations, gestures or transcription.
