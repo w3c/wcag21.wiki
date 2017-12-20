@@ -19,9 +19,7 @@ This is not achievable due to governing statutory requirements.
 
 comments - we lost the "speech" criteria, but at this point I do not remember why. I do not think speach signatures are included in 1.1.1 or captions etc as it is not a percivability  issue.
 
-## AC re-auth version
-
-## Re-authentication
+## Re-authentication (AC)
 
 Re-authentication processes do not rely upon the user to do any of the following:
 
