@@ -1,4 +1,5 @@
  see current  wording: https://www.w3.org/WAI/GL/wiki/2.2.7_Revision#
+(Correction from John Rochford: Previous address is for Interruptions. Most-recent commentary on Authentication is https://www.w3.org/WAI/GL/wiki/Comment_Summary_2-2-6 .)
 
 or
 re-authentication
